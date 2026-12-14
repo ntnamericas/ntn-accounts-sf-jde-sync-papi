@@ -3,8 +3,7 @@
     "global.xml",
     "common-service.xml",
     "api.xml",
-    "sf-to-jde-account.xml",
-    "jde-to-sf-account.xml"
+    "sf-to-jde-account.xml"
   ],
   "secureProperties": [],
   "supportedJavaVersions": [],
@@ -45,7 +44,6 @@
         "common-service.xml",
         "dwl/dataToJDE.dwl",
         "global.xml",
-        "jde-to-sf-account.xml",
         "log4j2.xml",
         "properties/common.yaml",
         "properties/dev-properties.yaml",
